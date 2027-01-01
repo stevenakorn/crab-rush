@@ -9,3 +9,11 @@
 
 - [three.js](https://threejs.org/) r149（MIT 授權）
 - 音效取自 CC0 授權的音效庫；夜鷺和食蟹獴的叫聲是用其他動物的聲音調整而成，不是實際錄音
+
+## English
+
+**Crab Rush** is a 3D browser game about the land crab migration in Kenting, Taiwan. Hunt the swarm as a crab-eating mongoose or a night heron, or play a mother crab and try to reach the sea alive.
+
+Play in English: https://stevenakorn.github.io/crab-rush/?lang=en
+
+The heron and mongoose calls are adapted from other animal sounds (CC0), not recordings of the real species.
